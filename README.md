@@ -89,6 +89,3 @@ int main()
 
 🎥 [Video Tutorial on YouTube](https://www.youtube.com/watch?v=PaAcVk5jUd8)
 &nbsp;&nbsp;|&nbsp;&nbsp;
-📺 [My YouTube Channel](https://www.youtube.com/channel/UC3ivOTE5EgpmF2DHLBmWIWg)
-&nbsp;&nbsp;|&nbsp;&nbsp;
-🌍 [My Website](https://www.programmingwithnick.com)
